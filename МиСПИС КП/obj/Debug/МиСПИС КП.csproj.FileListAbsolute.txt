@@ -1,0 +1,38 @@
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\МиСПИС КП.exe.config
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\МиСПИС КП.exe
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\МиСПИС КП.pdb
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\Npgsql.dll
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Buffers.dll
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Collections.Immutable.dll
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Memory.dll
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Text.Json.dll
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Threading.Channels.dll
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.ValueTuple.dll
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\Npgsql.xml
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Buffers.xml
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Collections.Immutable.xml
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Memory.xml
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Text.Json.xml
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Threading.Channels.xml
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\bin\Debug\System.ValueTuple.xml
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\obj\Debug\МиСПИС КП.csproj.AssemblyReference.cache
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\obj\Debug\МиСПИС_КП.Properties.Resources.resources
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\obj\Debug\МиСПИС КП.csproj.GenerateResource.cache
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\obj\Debug\МиСПИС КП.csproj.CoreCompileInputs.cache
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\obj\Debug\МиСПИС КП.csproj.Up2Date
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\obj\Debug\МиСПИС КП.exe
+C:\Users\nikit\source\repos\C#.labsWinform\МиСПИС КП\МиСПИС КП\obj\Debug\МиСПИС КП.pdb
